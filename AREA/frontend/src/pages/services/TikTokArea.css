@@ -1,0 +1,94 @@
+.tiktok-area-card {
+  margin: 0;
+  background: var(--ion-card-background, #1e1e1e);
+}
+
+.tiktok-area-card ion-card-title {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 12px;
+  color: #25f4ee; /* Couleur TikTok */
+}
+
+.tiktok-area-card ion-card-content p {
+  font-size: 14px;
+  color: #aaa;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.tiktok-area-card ion-item {
+  --padding-start: 0;
+  --inner-padding-end: 0;
+  --border-width: 0 0 1px 0;
+  margin-bottom: 16px;
+}
+
+.tiktok-area-card ion-label {
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  margin-bottom: 4px !important;
+}
+
+.tiktok-area-card ion-input {
+  --padding-start: 0;
+  --padding-end: 0;
+  font-size: 16px !important;
+  margin-top: 8px;
+}
+
+.tiktok-area-card ion-input input::placeholder {
+  font-size: 14px !important;
+  color: #666 !important;
+}
+
+.tiktok-area-card ion-button {
+  --border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  height: 48px;
+  background: linear-gradient(135deg, #25f4ee 0%, #fe2c55 100%);
+}
+
+/* Info Cards */
+.info-card,
+.tips-card {
+  background: var(--ion-card-background, #252525);
+  border-left: 3px solid #25f4ee;
+}
+
+.info-card ion-card-title,
+.tips-card ion-card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #25f4ee;
+}
+
+.info-card ol,
+.tips-card ul {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #ccc;
+  padding-left: 1.5rem;
+}
+
+.info-card li,
+.tips-card li {
+  margin-bottom: 8px;
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .tiktok-area-card ion-card-title {
+    font-size: 18px;
+  }
+
+  .tiktok-area-card ion-label {
+    font-size: 13px !important;
+  }
+
+  .tiktok-area-card ion-input input::placeholder {
+    font-size: 12px !important;
+  }
+}

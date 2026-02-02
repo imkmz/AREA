@@ -1,0 +1,59 @@
+/* Discord AREA - Web Styles Only */
+
+/* 🔵 INDICATEUR VISUEL - À SUPPRIMER APRÈS TEST */
+.discord-area-card::before {
+  content: "🌐 WEB CSS ACTIF";
+  display: block;
+  background: #4444ff;
+  color: white;
+  padding: 12px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 12px 12px 0 0;
+  margin: -24px -32px 20px -32px;
+}
+
+/* Styles spécifiques pour navigateur desktop */
+.discord-area-card {
+  max-width: 800px;
+  margin: 20px auto;
+  border-radius: 12px;
+  border: 3px solid blue; /* Pour bien voir que c'est web */
+}
+
+.discord-area-card ion-card-header {
+  padding: 24px 32px 16px 32px;
+}
+
+.discord-area-card ion-card-title {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.discord-area-card ion-card-content {
+  padding: 24px 32px 32px 32px;
+}
+
+.discord-area-card ion-item {
+  margin-bottom: 20px;
+}
+
+.discord-area-card ion-label {
+  font-size: 14px !important;
+  margin-bottom: 8px !important;
+}
+
+.discord-area-card ion-input,
+.discord-area-card ion-select {
+  --padding-start: 12px;
+  --padding-end: 12px;
+  --padding-top: 12px;
+  --padding-bottom: 12px;
+  font-size: 14px !important;
+}
+
+.discord-area-card ion-button {
+  height: 48px;
+  margin-top: 20px;
+  max-width: 300px;
+}

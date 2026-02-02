@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>AREA - Action REAction</title>
+
+        <base href="/" />
+
+        <meta name="color-scheme" content="light dark" />
+        <meta
+            name="viewport"
+            content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+        />
+        <meta name="format-detection" content="telephone=no" />
+        <meta name="msapplication-tap-highlight" content="no" />
+
+        <link rel="manifest" href="/manifest.json" />
+        <link rel="shortcut icon" type="image/png" href="/favicon.png" />
+
+        <!-- add to homescreen for ios -->
+        <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-title" content="AREA" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+        
+        <!-- Google OAuth Meta
+        <meta name="google-signin-client_id" content="165743124584-tjq8s8oc48vb8mk2ppgvkok8dr7no6jb.apps.googleusercontent.com">
+         -->
+        <!-- CSP relaxée pour Google OAuth -->
+        <meta
+            http-equiv="Content-Security-Policy"
+            content="default-src 'self' data: blob: 'unsafe-inline' 'unsafe-eval' https: http: ws: wss:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https: http:; connect-src 'self' 'unsafe-inline' https: http: ws: wss:; img-src 'self' data: blob: 'unsafe-inline' https: http:; frame-src 'self' https: http:; style-src 'self' 'unsafe-inline' https: http:;"
+        />
+    </head>
+    <body>
+        <div id="root"></div>
+        <script type="module" src="/src/main.tsx"></script>
+    </body>
+</html>

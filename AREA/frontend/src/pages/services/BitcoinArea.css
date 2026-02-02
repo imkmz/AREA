@@ -1,0 +1,74 @@
+
+.bitcoin-card {
+  margin: 0 0 1rem 0;
+  background: var(--ion-card-background, #1e1e1e);
+  border-radius: 15px;
+}
+
+.bitcoin-card ion-card-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #f7931a;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bitcoin-card ion-item {
+  --padding-start: 0;
+  --inner-padding-end: 0;
+  margin-bottom: 16px;
+  background: transparent;
+}
+
+.bitcoin-card ion-label {
+  font-size: 14px !important;
+  margin-bottom: 4px !important;
+}
+
+.bitcoin-card ion-input,
+.bitcoin-card ion-select {
+  font-size: 16px !important;
+}
+
+.bitcoin-info-card {
+  background: linear-gradient(135deg, #f7931a 0%, #ff6b35 100%);
+  color: white;
+  border-radius: 15px;
+  margin-bottom: 1rem;
+}
+
+.bitcoin-info-card ion-card-title {
+  color: white;
+}
+
+.bitcoin-info-card ol {
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.bitcoin-info-card ol li {
+  margin-bottom: 8px;
+}
+
+.bitcoin-price-card {
+  background: rgba(247, 147, 26, 0.1);
+  border: 2px solid #f7931a;
+  border-radius: 15px;
+}
+
+.bitcoin-price-card ion-card-title {
+  color: #f7931a;
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .bitcoin-card ion-card-title {
+    font-size: 18px;
+  }
+
+  .bitcoin-card ion-label {
+    font-size: 13px !important;
+  }
+}

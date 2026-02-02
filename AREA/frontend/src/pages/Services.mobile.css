@@ -1,0 +1,262 @@
+/* Services Page - Mobile Optimized - Dark Anthracite Only */
+
+/* Force dark everywhere */
+ion-page,
+ion-content,
+.services-page,
+.services-content {
+  --bg-primary: #1a1a1a;
+  --card-bg: #2a2a2a;
+  --card-hover: #333333;
+  --text-primary: #e0e0e0;
+  --text-secondary: #9e9e9e;
+  --border-color: #404040;
+  --accent-color: #666666;
+  background: #1a1a1a !important;
+}
+
+/* Force dark header and toolbar */
+ion-header,
+ion-toolbar {
+  --background: #1a1a1a !important;
+  --color: #e0e0e0 !important;
+  background: #1a1a1a !important;
+}
+
+ion-title {
+  color: #e0e0e0 !important;
+}
+
+ion-button {
+  --color: #e0e0e0 !important;
+}
+
+/* Background - Anthracite with grid */
+.services-content {
+  background: var(--bg-primary);
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 20px 20px;
+  min-height: 100vh;
+}
+
+/* Header mobile */
+.services-header {
+  text-align: center;
+  padding: 1.5rem 1rem 1.5rem 1rem;
+  background: var(--bg-primary);
+}
+
+.services-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+  color: var(--text-primary);
+  letter-spacing: -0.8px;
+}
+
+.services-header p {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Grid mobile - une colonne avec plus d'espace en bas */
+.services-grid {
+  padding: 0 1rem 6rem 1rem;
+}
+
+/* Service Cards mobile - Dark only */
+.service-card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+  transition: all 0.2s ease;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  height: auto;
+}
+
+.service-card:active {
+  transform: scale(0.97);
+  opacity: 0.9;
+}
+
+/* Card Header mobile */
+.service-card ion-card-header {
+  padding: 1.5rem 1.5rem 1rem 1.5rem;
+  background: transparent;
+}
+
+.service-icon-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0;
+}
+
+.service-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 1.75rem;
+  flex-shrink: 0;
+  background: #333333;
+  border: none;
+}
+
+.service-icon ion-icon {
+  color: #b0b0b0;
+}
+
+/* Service colors - subtle gray tones */
+.service-icon.youtube ion-icon { color: #c0c0c0; }
+.service-icon.discord ion-icon { color: #b8b8b8; }
+.service-icon.twitch ion-icon { color: #b0b0b0; }
+.service-icon.tiktok ion-icon { color: #c8c8c8; }
+.service-icon.google-calendar ion-icon { color: #a8a8a8; }
+.service-icon.bitcoin ion-icon { color: #d0d0d0; }
+
+.service-card ion-card-title {
+  font-size: 1.375rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+  text-transform: capitalize;
+  line-height: 1.2;
+  letter-spacing: -0.4px;
+}
+
+/* Card Content mobile */
+.service-card ion-card-content {
+  padding: 0 1.5rem 1.5rem 1.5rem;
+}
+
+.service-description {
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  margin-bottom: 1.25rem;
+  font-weight: 400;
+}
+
+/* Features mobile - iOS style */
+.feature-section {
+  margin-bottom: 1.25rem;
+}
+
+.feature-section strong {
+  display: block;
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.feature-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.feature-section li {
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  padding: 0.375rem 0;
+  padding-left: 1.25rem;
+  position: relative;
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+.feature-section li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--accent-color);
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.feature-section li.more-items {
+  font-style: normal;
+  color: var(--text-secondary);
+}
+
+/* Connect Button mobile - Dark gray */
+.connect-button {
+  margin-top: 0.75rem;
+  --background: #3a3a3a;
+  --background-activated: #4a4a4a;
+  --color: #d0d0d0;
+  --border-radius: 12px;
+  --box-shadow: none;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+  height: 50px;
+  font-size: 1rem;
+  border: none;
+}
+
+/* Error & Loading States mobile */
+.error-message {
+  background: #dc3545;
+  color: white;
+  padding: 0.875rem;
+  border-radius: 10px;
+  text-align: center;
+  margin: 0 1rem 1rem 1rem;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.loading-message {
+  color: var(--text-secondary);
+  text-align: center;
+  font-size: 1rem;
+  padding: 2rem 1rem;
+}
+
+.no-services-message {
+  color: var(--text-secondary);
+  text-align: center;
+  font-size: 1rem;
+  padding: 2rem 1rem;
+}
+
+/* Simple fade animation */
+.service-card {
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.service-card:nth-child(1) { animation-delay: 0.05s; }
+.service-card:nth-child(2) { animation-delay: 0.1s; }
+.service-card:nth-child(3) { animation-delay: 0.15s; }
+.service-card:nth-child(4) { animation-delay: 0.2s; }
+.service-card:nth-child(5) { animation-delay: 0.25s; }
+.service-card:nth-child(6) { animation-delay: 0.3s; }
+
+/* Optimisations tactiles */
+.service-card,
+.connect-button {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}

@@ -1,0 +1,130 @@
+/* GoogleCalendarArea - Mobile Dark Anthracite Only */
+
+/* Force dark everywhere */
+ion-page,
+ion-content {
+  --bg-primary: #1a1a1a;
+  --card-bg: #2a2a2a;
+  --text-primary: #e0e0e0;
+  --text-secondary: #9e9e9e;
+  background: #1a1a1a !important;
+}
+
+/* Force dark header and toolbar */
+ion-header,
+ion-toolbar {
+  --background: #1a1a1a !important;
+  --color: #e0e0e0 !important;
+  background: #1a1a1a !important;
+}
+
+ion-title {
+  color: #e0e0e0 !important;
+}
+
+ion-button {
+  --color: #e0e0e0 !important;
+}
+
+/* Background with grid */
+ion-content {
+  background: #1a1a1a;
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 20px 20px;
+  padding: 1rem !important;
+}
+
+/* Cards */
+ion-card {
+  background: #2a2a2a !important;
+  border: 1px solid #404040;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+  margin: 0 0 1rem 0 !important;
+  border-radius: 16px;
+}
+
+ion-card-header {
+  background: transparent !important;
+  padding: 1.5rem 1.5rem 1rem 1.5rem !important;
+}
+
+ion-card-title {
+  color: #e0e0e0 !important;
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+  margin-bottom: 0.5rem !important;
+  line-height: 1.3 !important;
+}
+
+ion-card-content {
+  color: #9e9e9e !important;
+  padding: 0 1.5rem 1.5rem 1.5rem !important;
+}
+
+ion-card-content p {
+  margin: 0 0 1.5rem 0 !important;
+  line-height: 1.6 !important;
+  font-size: 0.95rem !important;
+}
+
+/* Form inputs */
+ion-item {
+  --background: #2a2a2a !important;
+  --color: #e0e0e0 !important;
+  --border-color: #404040 !important;
+  --padding-start: 0 !important;
+  --inner-padding-end: 0 !important;
+  margin-bottom: 1.5rem !important;
+}
+
+ion-label {
+  color: #9e9e9e !important;
+  font-size: 0.9rem !important;
+  font-weight: 500 !important;
+  margin-bottom: 0.75rem !important;
+  display: block !important;
+}
+
+ion-input {
+  --color: #e0e0e0 !important;
+  --placeholder-color: #666666 !important;
+  --padding-start: 1rem !important;
+  --padding-end: 1rem !important;
+  --padding-top: 0.875rem !important;
+  --padding-bottom: 0.875rem !important;
+  background: #1a1a1a !important;
+  border: 1px solid #404040 !important;
+  border-radius: 12px !important;
+  margin-top: 0.5rem !important;
+  font-size: 1rem !important;
+}
+
+ion-select {
+  --color: #e0e0e0 !important;
+  --placeholder-color: #666666 !important;
+  --padding-start: 1rem !important;
+  --padding-end: 1rem !important;
+  --padding-top: 0.875rem !important;
+  --padding-bottom: 0.875rem !important;
+  background: #1a1a1a !important;
+  border: 1px solid #404040 !important;
+  border-radius: 12px !important;
+  margin-top: 0.5rem !important;
+  min-height: 50px !important;
+}
+
+/* Buttons */
+ion-button {
+  --background: #3a3a3a !important;
+  --background-activated: #4a4a4a !important;
+  --color: #d0d0d0 !important;
+  --border-radius: 12px !important;
+  border: 1px solid #4a4a4a !important;
+  margin-top: 1.5rem !important;
+  height: 50px !important;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+}
+

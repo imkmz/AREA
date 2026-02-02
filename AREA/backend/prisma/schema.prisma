@@ -1,0 +1,34 @@
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "linux-musl-openssl-3.0.x"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            Int      @id @default(autoincrement())
+  email         String   @unique
+  name          String
+  password_hash String?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  googleId      String?  @unique
+  areas         Area[]
+}
+
+model Area {
+  id               Int      @id @default(autoincrement())
+  userId           Int
+  actionService    String   @default("youtube")
+  actionType       String   @default("new_video")
+  actionParam      String
+  reactionService  String   @default("email")
+  reactionType     String   @default("send_email")
+  reactionParam    String
+  lastExecutedData String?
+  createdAt        DateTime @default(now())
+  user             User     @relation(fields: [userId], references: [id])
+}

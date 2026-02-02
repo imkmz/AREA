@@ -1,0 +1,51 @@
+/* Global Dark Theme - Force anthracite everywhere */
+
+:root {
+  --ion-background-color: #1a1a1a;
+  --ion-background-color-rgb: 26, 26, 26;
+  --ion-text-color: #e0e0e0;
+  --ion-text-color-rgb: 224, 224, 224;
+  --ion-color-step-50: #1e1e1e;
+  --ion-color-step-100: #2a2a2a;
+  --ion-color-step-150: #363636;
+  --ion-color-step-200: #404040;
+  --ion-color-step-250: #4a4a4a;
+  --ion-color-step-300: #545454;
+  --ion-color-step-350: #5e5e5e;
+  --ion-color-step-400: #686868;
+  --ion-color-step-450: #727272;
+  --ion-color-step-500: #7c7c7c;
+  --ion-color-step-550: #868686;
+  --ion-color-step-600: #909090;
+  --ion-color-step-650: #9a9a9a;
+  --ion-color-step-700: #a4a4a4;
+  --ion-color-step-750: #aeaeae;
+  --ion-color-step-800: #b8b8b8;
+  --ion-color-step-850: #c2c2c2;
+  --ion-color-step-900: #cccccc;
+  --ion-color-step-950: #d6d6d6;
+  --ion-toolbar-background: #1a1a1a;
+  --ion-toolbar-color: #e0e0e0;
+  --ion-item-background: #2a2a2a;
+  --ion-item-color: #e0e0e0;
+}
+
+body {
+  background: #1a1a1a !important;
+}
+
+ion-app,
+ion-content {
+  --background: #1a1a1a !important;
+  background: #1a1a1a !important;
+}
+
+ion-header,
+ion-toolbar {
+  --background: #1a1a1a !important;
+  --color: #e0e0e0 !important;
+}
+
+ion-title {
+  color: #e0e0e0 !important;
+}

@@ -1,0 +1,145 @@
+/* Twitch AREA Styles */
+
+.twitch-card {
+  background: var(--ion-card-background, #1e1e1e);
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+.twitch-card ion-card-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--ion-text-color, #ffffff);
+}
+
+.twitch-card ion-card-content p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.twitch-card ion-item {
+  --padding-start: 0;
+  --inner-padding-end: 0;
+  margin-bottom: 1rem;
+}
+
+.twitch-card ion-label {
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  margin-bottom: 4px !important;
+}
+
+.twitch-card ion-input,
+.twitch-card ion-select {
+  --padding-start: 0;
+  --padding-end: 0;
+  font-size: 16px !important;
+  margin-top: 8px;
+}
+
+.twitch-button {
+  --background: linear-gradient(135deg, #9146ff 0%, #6441a5 100%);
+  --background-hover: linear-gradient(135deg, #8138e0 0%, #5a388f 100%);
+  --border-radius: 12px;
+  height: 50px;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-top: 1.5rem;
+  box-shadow: 0 4px 15px rgba(145, 70, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.twitch-button:hover:not([disabled]) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(145, 70, 255, 0.4);
+}
+
+.twitch-button[disabled] {
+  opacity: 0.5;
+  --background: #cbd5e0;
+  box-shadow: none;
+}
+
+/* Info Cards */
+.info-card,
+.config-card {
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  background: var(--ion-card-background, #1e1e1e);
+}
+
+.info-card ion-card-title,
+.config-card ion-card-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--ion-text-color, #ffffff);
+}
+
+.info-card ion-card-content,
+.config-card ion-card-content {
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.info-card ol,
+.config-card ul {
+  padding-left: 1.5rem;
+  margin: 0;
+}
+
+.info-card li,
+.config-card li {
+  margin-bottom: 0.5rem;
+}
+
+.config-card code {
+  background: rgba(145, 70, 255, 0.2);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: monospace;
+  color: #9146ff;
+}
+
+.config-card a {
+  color: #9146ff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.config-card a:hover {
+  text-decoration: underline;
+  color: #b366ff;
+}
+
+/* Mobile Responsive */
+@media (max-width: 640px) {
+  .twitch-card ion-card-title {
+    font-size: 18px;
+  }
+
+  .twitch-card ion-card-content p {
+    font-size: 13px;
+  }
+
+  .twitch-card ion-label {
+    font-size: 13px !important;
+  }
+
+  .twitch-card ion-input input::placeholder,
+  .twitch-card ion-select::placeholder {
+    font-size: 13px !important;
+  }
+
+  .twitch-button {
+    height: 45px;
+    font-size: 0.95rem;
+  }
+
+  .info-card ion-card-title,
+  .config-card ion-card-title {
+    font-size: 16px;
+  }
+}

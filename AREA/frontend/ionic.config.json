@@ -1,0 +1,7 @@
+{
+  "name": "AREA",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}

@@ -1,0 +1,72 @@
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: area-postgres
+    environment:
+      POSTGRES_USER: area_user
+      POSTGRES_PASSWORD: area_password
+      POSTGRES_DB: area_db
+    ports:
+      - "5435:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - area-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U area_user -d area_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: area-backend
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: "postgresql://area_user:area_password@postgres:5432/area_db?schema=public"
+      NODE_ENV: development
+      PORT: 8080
+      JWT_SECRET: your-secret-key-change-in-production
+      GMAIL_USER: ${GMAIL_USER}
+      GMAIL_PASS: ${GMAIL_PASS}
+      TWITCH_CLIENT_ID: ${TWITCH_CLIENT_ID}
+      TWITCH_CLIENT_SECRET: ${TWITCH_CLIENT_SECRET}
+      TWITCH_ACCESS_TOKEN: ${TWITCH_ACCESS_TOKEN}
+      DISCORD_BOT_TOKEN: ${DISCORD_BOT_TOKEN}
+      YOUTUBE_API_KEY: ${YOUTUBE_API_KEY}
+      COINGECKO_API_KEY: ${COINGECKO_API_KEY}
+      TIKTOK_CLIENT_KEY: ${TIKTOK_CLIENT_KEY}
+      TIKTOK_SECRET_KEY: ${TIKTOK_SECRET_KEY}
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN}
+      TELEGRAM_CHAT_ID: ${TELEGRAM_CHAT_ID}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID}
+      GOOGLE_MOBILE_CLIENT_ID: ${GOOGLE_MOBILE_CLIENT_ID}
+    ports:
+      - "8080:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - area-network
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: area-frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - area-network
+
+volumes:
+  postgres_data:
+
+networks:
+  area-network:
+    driver: bridge

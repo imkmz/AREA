@@ -1,0 +1,169 @@
+/* Dashboard - Mobile Dark Anthracite Only */
+
+/* Force dark everywhere */
+ion-page,
+ion-content,
+.dashboard-content {
+  --bg-primary: #1a1a1a;
+  --card-bg: #2a2a2a;
+  background: #1a1a1a !important;
+}
+
+/* Force dark header and toolbar */
+ion-header,
+ion-toolbar {
+  --background: #1a1a1a !important;
+  --color: #e0e0e0 !important;
+  background: #1a1a1a !important;
+}
+
+ion-title {
+  color: #e0e0e0 !important;
+}
+
+/* Background with grid */
+.dashboard-content {
+  background: #1a1a1a;
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 20px 20px;
+  padding: 1rem !important;
+}
+
+.dashboard-container {
+  padding: 0 !important;
+  max-width: 100%;
+}
+
+/* Cards */
+ion-card,
+.profile-card,
+.google-card,
+.actions-card {
+  background: #2a2a2a !important;
+  border: 1px solid #404040;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+  margin: 0 0 1rem 0 !important;
+  border-radius: 16px;
+}
+
+ion-card-header {
+  background: transparent !important;
+  padding: 1.5rem 1.5rem 1rem 1.5rem !important;
+}
+
+ion-card-title {
+  color: #e0e0e0 !important;
+  font-size: 1.3rem !important;
+}
+
+ion-card-content {
+  color: #9e9e9e !important;
+  padding: 0 1.5rem 1.5rem 1.5rem !important;
+}
+
+/* Profile Card */
+.profile-card {
+  background: #2a2a2a !important;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.profile-avatar {
+  width: 60px;
+  height: 60px;
+  background: #3a3a3a;
+  border: 2px solid #4a4a4a;
+}
+
+.profile-avatar ion-icon {
+  color: #9e9e9e;
+}
+
+.profile-info ion-card-title {
+  color: #e0e0e0 !important;
+  font-size: 1.3rem !important;
+  margin-bottom: 0.25rem !important;
+}
+
+.profile-email {
+  color: #9e9e9e !important;
+  font-size: 0.9rem !important;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #404040;
+}
+
+.info-item strong {
+  color: #9e9e9e;
+}
+
+.info-item span {
+  color: #e0e0e0;
+}
+
+/* Google Card */
+.google-status {
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.status-chip {
+  background: #3a3a3a !important;
+  color: #e0e0e0 !important;
+  border: none !important;
+}
+
+.status-description {
+  color: #9e9e9e !important;
+  line-height: 1.6;
+  margin: 1rem 0;
+}
+
+/* Buttons - ALL the same style */
+ion-button,
+.google-action-button,
+.action-button {
+  --background: #3a3a3a !important;
+  --background-activated: #4a4a4a !important;
+  --color: #d0d0d0 !important;
+  --border-radius: 12px !important;
+  border: none !important;
+  margin-top: 1rem !important;
+  height: 50px !important;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+}
+
+/* Remove any outline/border on buttons */
+ion-button::part(native) {
+  border: none !important;
+  outline: none !important;
+}
+
+/* Action buttons in Quick Actions */
+.action-button {
+  margin-bottom: 0.75rem !important;
+}
+
+.loading-container {
+  color: #9e9e9e;
+}
+
+.error-message {
+  background: #dc3545;
+  color: white;
+  padding: 1rem;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
